@@ -1,0 +1,74 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: white;
+}
+
+.ecabezado {
+background-image: url(recursos/img/playa.jpg);
+background-size: cover;
+background-position: center;
+height: 500px;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+color: white;
+}
+
+.textoEncabezado h1 {
+font-size: 32px;
+margin-bottom: 10px;
+color: black;
+}
+
+.textoEncabezado p {
+
+    font-size: 14px;
+}
+
+.textoEncabezado button{
+margin-top: 15px;
+padding: 10px 20px;
+border: 1px solid white;
+background: transparent;
+color: white;
+cursor: pointer;
+}
+ 
+.contenedor {
+
+width: 80%;
+margin: auto;
+margin-top: 30px ;
+}
+h2 {
+
+    margin-bottom: 10px;
+}
+.cuadro {
+display: grid;
+grid-template-columns: repeat(3 , 1fr);
+gap: 10px;
+
+}
+
+.tarjeta {
+background-color: white;
+padding: 10px;
+font-size: 12px;
+
+}
+
+.tarjeta img{
+width: 100%;
+height: 150px;
+object-fit: cover;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
